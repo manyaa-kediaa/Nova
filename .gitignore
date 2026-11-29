@@ -25,3 +25,11 @@ backend/.localdb/
 
 # Papers generated while testing
 /sample-output/
+
+# Local academic documents
+/docs/NOVA_Final_Report.*
+/docs/NOVA_Presentation.*
+/docs/Project_Report.pdf
+/Final Report*.docx
+/Final Report*.pdf
+/NOVA presentation*.pdf
