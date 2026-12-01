@@ -585,5 +585,8 @@ The code for every engine is in place. What it needs now is data.
 
 ---
 
-## License
-This project is for academic purposes. Course material uploaded to the platform remains the property of its authors.
+## Ownership and use
+
+**Manya Kedia** owns NOVA. All rights reserved. This repository is available for academic viewing.
+
+For permission to use, modify or publish the project, contact [Manya Kedia](mailto:curiousmind829@gmail.com). See [NOTICE.md](NOTICE.md) for the full terms.
